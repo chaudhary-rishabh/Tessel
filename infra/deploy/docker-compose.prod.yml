@@ -196,7 +196,7 @@ services:
       mcp-server: { condition: service_healthy }
 
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     profiles: [data]
     # Only POSTGRES_PASSWORD, split out of .env by deploy.sh.
